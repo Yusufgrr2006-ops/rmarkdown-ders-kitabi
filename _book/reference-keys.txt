@@ -1,0 +1,14 @@
+fig:mtcars-plot
+fig:bookdown-base-plot
+ön-söz
+bu-kitabı-nasıl-kullanmalısın
+hedef-kitle
+içindekiler
+giris
+r-markdown-nedir
+r-markdown-çalışma-mantığı
+örnek-r-kod-bloğu
+bookdown-yapisi
+bookdown-neden-kullanılır
+bookdown-dosya-yapısı
+base-r-ile-hızlı-grafik

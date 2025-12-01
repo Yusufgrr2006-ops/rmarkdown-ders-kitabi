@@ -1,0 +1,52 @@
+# Bookdown Yapısı ve Kitap Oluşturma {#bookdown-yapisi}
+
+Bu bölümde Bookdown’ın çalışma mantığını, dosya yapısını ve kitap oluşturma sürecini inceleyeceğiz.
+
+---
+
+## Bookdown Neden Kullanılır?
+
+Bookdown; R Markdown belgelerini kitap veya web sitesi formatında düzenlemeyi sağlayan güçlü bir araçtır. Başlıca avantajları:
+
+- Bölümleri ayrı dosyalar hâlinde tutar  
+- Otomatik numaralandırma yapar  
+- Çapraz referans (şekil, tablo, bölüm) desteği sunar  
+- HTML, PDF ve EPUB çıktıları üretir  
+- R kodlarını dinamik biçimde işleterek tekrar üretilebilir doküman sağlar  
+
+---
+
+## Bookdown Dosya Yapısı
+
+Bir bookdown projesi genellikle şöyle görünür:
+knitr::opts_chunk$set(
+echo = TRUE,
+message = FALSE,
+warning = FALSE,
+fig.width = 7,
+fig.height = 4,
+dpi = 96,
+dev = "png"
+)
+## Bookdown Dosya Yapısı
+
+Bir bookdown projesi genellikle şöyle görünür:
+
+- index.Rmd
+- 01-intro.Rmd
+- 02-chapter.Rmd
+- _bookdown.yml
+- _output.yml
+- images/
+
+---
+### Base R ile hızlı grafik
+```{r bookdown-base-plot, echo=TRUE, fig.cap="Base R: MPG vs Weight"}
+# mtcars veri setinden MPG ve ağırlık ilişkisi
+plot(mtcars$mpg, mtcars$wt,
+     xlab = "Miles per Gallon (MPG)",
+     ylab = "Weight (1000 lbs)",
+     main = "MPG vs Weight (Base R)",
+     pch = 19)
+```
+
